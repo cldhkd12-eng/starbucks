@@ -1,0 +1,784 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul,
+li {
+    list-style: none;
+}
+
+body {
+    font-family: 'Nanum Gothic', sans-serif;
+    line-height: 1.4;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    vertical-align: bottom;
+}
+
+.stb-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    width: 100%;
+    position: relative;
+}
+
+/* --- Header & Nav --- */
+.stb-header {
+    background: #f6f5ef;
+    border-bottom: 1px solid #e5e5e5;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    height: 115px;
+}
+
+.stb-header-container {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-end;
+    position: relative;
+    height: 100%;
+    padding-bottom: 15px;
+}
+
+.stb-logo img {
+    width: 75px;
+}
+
+.stb-nav-group {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-left: 30px;
+}
+
+.stb-util-menu {
+    position: absolute;
+    top: 20px;
+    right: 0;
+}
+
+.stb-util-menu ul {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    font-size: 12px;
+    color: #555;
+}
+
+.stb-util-sep {
+    color: #ccc;
+    font-size: 10px;
+    pointer-events: none;
+}
+
+.stb-search-wrapper {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #ccc;
+    padding: 6px 12px;
+    border-radius: 6px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.stb-search-wrapper input {
+    border: none;
+    outline: none;
+    width: 0;
+    transition: width 0.4s;
+    background: transparent;
+}
+
+.stb-search-wrapper:hover input {
+    width: 100px;
+}
+
+.stb-search-wrapper i {
+    font-size: 16px;
+    color: #333;
+}
+
+.stb-main-nav ul {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    font-size: 13px;
+    color: #333;
+}
+
+.stb-main-content {
+    padding-top: 115px;
+}
+
+/* --- Section 1: Hero --- */
+.stb-hero-visual {
+    background: url(img/contail.jpg) no-repeat center/cover;
+    height: 640px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.stb-hero-content {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0 40px;
+}
+
+.stb-hero-branding {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+    z-index: 20;
+    flex-shrink: 0;
+    margin-left: -160px; /* Pushed further left as requested */
+}
+
+.stb-hero-title {
+    max-width: 480px;
+    /* Slightly larger to fill space */
+    width: 100%;
+    height: auto;
+}
+
+.stb-btn-outline-hero {
+    border: 1.5px solid #8f4d1e;
+    padding: 12px 45px;
+    border-radius: 8px;
+    font-weight: bold;
+    color: #8f4d1e;
+    display: inline-block;
+    background-color: #fcebbd;
+    box-shadow: 0 4px 10px rgba(143, 77, 30, 0.2);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.stb-btn-outline-hero:hover {
+    background-color: #8f4d1e;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(143, 77, 30, 0.3);
+}
+
+.stb-btn-outline-dark {
+    border: 1px solid #333;
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: #333;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.stb-btn-outline-dark:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+.stb-hero-products {
+    position: relative;
+    width: 850px;
+    height: 580px;
+    flex-shrink: 0;
+}
+
+.stb-hero-group-img {
+    width: 820px;
+    height: auto;
+    position: absolute;
+    bottom: 70px; /* Lifted up to stay within background */
+    left: 0px; /* Centered relative to its container to avoid overlap */
+}
+
+/* --- Section 2: Ticker --- */
+.stb-info-ticker {
+    display: flex;
+    height: 62px;
+}
+
+.stb-ticker-notice {
+    background: #111;
+    color: #fff;
+    width: 50%;
+}
+
+.stb-ticker-promo {
+    background: #f6f5ef;
+    width: 50%;
+}
+
+.stb-ticker-inner-left {
+    max-width: 550px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 0 30px;
+    margin-left: auto;
+}
+
+.stb-ticker-label {
+    font-size: 13px;
+    font-weight: bold;
+    color: #fff;
+    white-space: nowrap;
+}
+
+.stb-ticker-label-dark {
+    font-size: 13px;
+    font-weight: bold;
+    color: #333;
+    white-space: nowrap;
+}
+
+.stb-ticker-list {
+    list-style: none;
+    flex: 1;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.stb-ticker-list li a {
+    color: #ccc;
+    font-size: 13px;
+}
+
+.stb-ticker-inner-right {
+    max-width: 550px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+.stb-btn-circle-white {
+    border: 2px solid #fff;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    transition: transform 0.3s;
+}
+
+.stb-btn-circle-white:hover {
+    transform: rotate(90deg);
+}
+
+.stb-btn-circle-dark {
+    border: 2px solid #333;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+    font-size: 14px;
+    transition: transform 0.3s;
+}
+
+.stb-btn-circle-dark:hover {
+    transform: translateY(3px);
+}
+
+/* --- Section 3: Membership --- */
+.stb-membership-area {
+    background: #1e3932;
+    color: #fff;
+    padding: 30px 0;
+}
+
+.stb-membership-flex {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.stb-rewards-logo {
+    width: 140px;
+}
+
+.stb-membership-details {
+    flex: 1;
+}
+
+.stb-membership-headline {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    gap: 20px;
+}
+
+.stb-text-content h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.stb-text-content p {
+    font-size: 13px;
+    color: #ccc;
+    line-height: 1.8;
+}
+
+.stb-action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: stretch;
+}
+
+.stb-btn-filled-green {
+    background: #1e7c4f;
+    border: 1px solid #4caf7d;
+    padding: 10px 22px;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 13px;
+    text-align: center;
+}
+
+.stb-btn-outline-white {
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    padding: 10px 22px;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 13px;
+    text-align: center;
+}
+
+.stb-membership-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.stb-membership-footer p {
+    font-size: 12px;
+    color: #aaa;
+    line-height: 1.7;
+    flex: 1;
+}
+
+.stb-btn-gift {
+    white-space: nowrap;
+    padding: 10px 18px;
+    font-size: 12px;
+}
+
+/* --- Section 4: Bean --- */
+.stb-product-bean {
+    background: url(img/Section\ \(1\).jpg) no-repeat center/cover;
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.stb-bean-layout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    position: relative;
+    z-index: 2;
+}
+
+.stb-bean-image img {
+    max-width: 300px;
+}
+
+.stb-bean-info {
+    color: #7a152e;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.stb-bean-info h4 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.stb-bean-info h2 {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.stb-bean-info p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.stb-btn-outline-brown {
+    color: #7a152e;
+    display: inline-block;
+    padding: 8px 25px;
+    border: 1px solid #7a152e;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.stb-btn-outline-brown:hover {
+    background-color: #7a152e;
+    color: #fff;
+}
+
+/* --- Section 5: Reserve --- */
+.stb-brand-reserve {
+    background: #f6f5ef;
+    /* Light cream background */
+    padding: 100px 0;
+}
+
+.stb-reserve-layout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 120px;
+    /* Increased gap */
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+.stb-reserve-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.stb-reserve-logo {
+    width: 480px;
+    /* Increased logo size */
+    height: auto;
+}
+
+.stb-btn-outline-gold {
+    color: #b87643;
+    font-size: 15px;
+    font-weight: bold;
+    display: inline-block;
+    border: 1px solid #b87643;
+    padding: 10px 35px;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.stb-btn-outline-gold:hover {
+    background-color: #b87643;
+    color: #fff;
+}
+
+.stb-reserve-coffee {
+    max-width: 550px;
+    /* Increased coffee image size */
+    height: auto;
+}
+
+/* --- Section 6: Curator --- */
+.stb-curator-pick {
+    background: url(img/Section.jpg) no-repeat center/cover fixed;
+    /* Background fixed */
+    padding: 100px 0;
+    color: #fff;
+    min-height: 800px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.stb-curator-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    width: 100%;
+    max-width: 1240px;
+    /* Matched to hero/header */
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.stb-curator-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 450px;
+}
+
+.stb-pick-image-title {
+    max-width: 400px;
+    margin-bottom: 40px;
+}
+
+.stb-curator-desc {
+    margin-bottom: 30px;
+}
+
+.stb-curator-desc h3 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #fff;
+    line-height: 1.5;
+}
+
+.stb-curator-desc p {
+    font-size: 14px;
+    color: #fff;
+    line-height: 1.6;
+}
+
+.stb-btn-outline-white-large {
+    border: 1px solid #fff;
+    padding: 12px 35px;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #fff;
+    display: inline-block;
+    transition: all 0.3s;
+}
+
+.stb-btn-outline-white-large:hover {
+    background: #fff;
+    color: #333;
+}
+
+.stb-curator-image {
+    position: relative;
+    width: 600px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.stb-fav-3photo {
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    display: block;
+}
+
+/* --- Section 7: Reserve Magazine --- */
+.stb-reserve-magazine {
+    padding: 100px 0;
+    background: #fff;
+    overflow: hidden;
+}
+
+.stb-magazine-layout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    max-width: 1240px;
+}
+
+.stb-magazine-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex: 1;
+}
+
+.stb-reserve-title-group {
+    margin-bottom: 30px;
+}
+
+.stb-reserve-logo-img {
+    max-width: 450px;
+    /* Logo + Title image size */
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.stb-reserve-subtext {
+    font-size: 15px;
+    color: #333;
+    letter-spacing: -0.5px;
+}
+
+.stb-btn-outline-dark-reserve {
+    border: 1px solid #222;
+    padding: 8px 30px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #222;
+    display: inline-block;
+    transition: all 0.3s;
+}
+
+.stb-btn-outline-dark-reserve:hover {
+    background: #222;
+    color: #fff;
+}
+
+.stb-magazine-visual {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.stb-reserve-visual-img {
+    max-width: 600px;
+    height: auto;
+}
+
+/* --- Section 8: Store Find --- */
+.stb-store-find {
+    background: url(img/Section3.jpg) no-repeat center/cover;
+    padding: 100px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.stb-store-layout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    max-width: 1240px;
+    position: relative;
+}
+
+.stb-store-visuals {
+    position: relative;
+    width: 450px;
+    height: 400px;
+}
+
+.stb-store-img-large {
+    width: 380px;
+    height: 380px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.stb-store-img-small {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    position: absolute;
+    bottom: -20px;
+    right: -10px;
+    border: 5px solid #fff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.stb-store-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+    flex: 1;
+}
+
+.stb-store-headings img {
+    display: block;
+    max-width: 400px;
+    margin-bottom: 10px;
+}
+
+.stb-store-details {
+    color: #333;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.stb-store-last-line {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.stb-btn-outline-dark-store {
+    border: 1px solid #333;
+    padding: 10px 35px;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #333;
+    display: inline-block;
+    transition: all 0.3s;
+}
+
+.stb-btn-outline-dark-store:hover {
+    background: #333;
+    color: #fff;
+}
+
+.stb-store-icon {
+    position: absolute;
+    bottom: 20px;
+    right: 40px;
+    max-width: 200px;
+}
+
+/* --- Footer --- */
+.stb-footer {
+    background: #2c2a29;
+    padding: 40px 0;
+    color: #999;
+}
+
+.stb-footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stb-footer-nav li a {
+    font-size: 12px;
+    color: #ccc;
+}
+
+.stb-footer-nav li a:hover {
+    text-decoration: underline;
+    color: #fff;
+}
+
+.stb-footer-copyright {
+    text-align: center;
+    font-size: 12px;
+}
